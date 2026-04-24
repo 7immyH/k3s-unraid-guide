@@ -1,0 +1,5 @@
+title: k3s on Unraid
+description: A complete guide for deploying a 2-node k3s Kubernetes cluster on Unraid using Ubuntu cloud-init images
+remote_theme: pages-themes/hacker@v0.2.0
+plugins:
+  - jekyll-remote-theme
