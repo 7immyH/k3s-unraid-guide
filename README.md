@@ -14,7 +14,7 @@ A complete guide for deploying a 2-node k3s Kubernetes cluster on Unraid using U
 
 ## View the Guide
 
-📖 **[Read the full guide](https://YOUR_USERNAME.github.io/k3s-unraid-guide/)**
+📖 **[Read the full guide](https://7immyH.github.io/k3s-unraid-guide/)**
 
 ## Hardware Specs
 
